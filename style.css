@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #4b714f;
+    color: #f4eee4;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+    /* Soporte a pantallas moviles */
+    overflow: hidden;
+}
+
+/* HEADER */
+
+header {
+    background: #4b714f;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* TITULO */
+
+.logo {
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* NAV */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+}
+
+nav li {
+    flex-grow: 1;
+    /* Permite que los botones crezcan para llenar la fila */
+}
+
+nav a {
+    display: block;
+    text-align: center;
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 13px;
+    color: #e5e5e5;
+    padding: 8px 14px;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #111;
+    color: white;
+    border: 1px solid #111;
+}
+
+/* PDF */
+
+main {
+    display: flex;
+    flex: 1;
+    padding: 0;
+}
+
+.pdf-container {
+    width: 100%;
+    display: flex;
+    flex: 1;
+    background: white;
+}
+
+iframe {
+    display: block;
+    /* Corrige el espacio en blanco inferior */
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* TABLET */
+
+@media (max-width:900px) {
+
+    header {
+        padding: 20px;
+        text-align: center;
+    }
+
+}
+
+/* CELULAR */
+
+@media (max-width:600px) {
+
+    .logo {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    header {
+        padding: 15px 10px;
+    }
+
+    nav ul {
+        gap: 6px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+}
